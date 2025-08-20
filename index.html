@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!--==== SWIPER CSS ===== -->
+    <link rel="stylesheet" href="assets/CSS/swiper-bundle.min.css">
+
+    <!-- ==== BOX ICONS ==== -->
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- ==== CSS ==== -->
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Anand Gandhamwar - Portfolio</title>
+</head>
+<body>
+
+    <!--  ==== SCROLL TOP ==== -->
+    <a href="#" class="scrolltop" id="scroll-top">
+        <i class='bx bx-chevron-up scrolltop__icon'></i>
+    </a>
+
+    <!-- ====  HEADER ===== -->
+    <header class="l-header" id="header">
+        <nav class="nav bd-container">
+            <a href="#" class="nav__logo">Anand Gandhamwar</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="l-main">
+        <!-- Home  -->
+        <section class="home" id="home">
+            <div class="home__container bd-container bd-grid">
+                <div class="home__data">
+                    <span class="home__greeting">Hey, I am </span>
+                    <h1 class="home__name">Anand Gandhamwar</h1>
+                    <span class="home__profession">Aspiring Data Analyst | Python Developer</span>
+                    <span><h5>"Eat 🍽️, Sleep 😴, Code 💻, Repeat 🔁"</h5></span>
+                </div>
+                <div class="home__social">
+                    <a href="https://www.linkedin.com/in/anandg2009/" class="home__social-icon" target="_blank"><i class="bx bxl-linkedin"></i></a>
+                    <a href="https://github.com/anandg2009" class="home__social-icon" target="_blank"><i class="bx bxl-github"></i></a>
+                    <a href="mailto:anandgandhamwar25@gmail.com" class="home__social-icon"><i class='bx bx-envelope'></i></a>
+                </div>
+
+                <div class="home__img">
+                    <img src="profile_picture.jpeg" alt="Profile Picture">
+                </div>
+            </div>
+        </section>
+
+        <!-- ==== ABOUT ==== -->
+        <section class="about section bd-container" id="about">
+            <span class="section-subtitle">My History</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="about__container bd-grid">
+                <div class="about__data bd-grid">
+                    <p class="about__description">
+                        Hi, I am <strong>Anand Gandhamwar</strong>, passionate about Data Analysis, Python, and Machine Learning. 
+                        I enjoy solving problems with data, building meaningful projects, and continuously learning new technologies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==== SKILLS ==== -->
+        <section class="services section bd-container" id="services">
+            <span class="section-subtitle">What I can do</span>
+            <h2 class="section-title">Skills</h2>
+            <div class="services__container bd-grid">
+                <div class="services__data">
+                    <i class="bx bxl-python services__icon"></i>
+                    <h3 class="services__title">Python & Data Analysis</h3>
+                    <ul>
+                        <li>Pandas, NumPy</li>
+                        <li>Matplotlib, Seaborn</li>
+                        <li>SQL</li>
+                        <li>Excel</li>
+                    </ul>
+                </div>
+
+                <div class="services__data">
+                    <i class="bx bxs-brain services__icon"></i>
+                    <h3 class="services__title">Machine Learning</h3>
+                    <ul>
+                        <li>Regression, Classification</li>
+                        <li>Clustering</li>
+                        <li>Data Preprocessing</li>
+                    </ul>
+                </div>
+
+                <div class="services__data">
+                    <i class="bx bx-laptop services__icon"></i>
+                    <h3 class="services__title">Other Tools</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>Jupyter Notebook</li>
+                        <li>Power BI (Basics)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==== CONTACT ==== -->
+        <section class="contact section bd-container" id="contact">
+            <span class="section-subtitle">For Collaboration</span>
+            <h2 class="section-title">Contact Me</h2>
+
+            <div class="contact__container bd-grid">
+                <div class="contact_content bd-grid">
+                    <div class="contact__box">
+                        <i class="bx bxl-linkedin contact__icon"></i>
+                        <h3 class="contact__title">LinkedIn</h3>
+                        <a href="https://www.linkedin.com/in/anandg2009/" class="button button-link" target="_blank">View Profile</a>
+                    </div>
+                </div>
+
+                <div class="contact_content bd-grid">
+                    <div class="contact__box">
+                        <i class="bx bx-envelope contact__icon"></i>
+                        <h3 class="contact__title">Email</h3>
+                        <span class="contact__description">anandgandhamwar25@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--  ==== FOOTER ==== -->
+    <footer class="footer">
+        <div class="footer__container bd-container">
+            <h1 class="footer__title">Anand Gandhamwar</h1>
+            <p class="footer_description">I am a data enthusiast who loves solving real-world problems using Python, data analysis, and machine learning. Always learning, always growing.</p>
+
+            <div class="footer__social">
+                <a href="https://www.linkedin.com/in/anandg2009/" class="footer__link" target="_blank"><i class="bx bxl-linkedin"></i></a>
+                <a href="https://github.com/anandg2009" class="footer__link" target="_blank"><i class="bx bxl-github"></i></a>
+                <a href="mailto:anandgandhamwar25@gmail.com" class="footer__link"><i class="bx bx-envelope"></i></a>
+            </div>
+            <p class="footer__copy">&#169; 2025 Anand Gandhamwar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ==== JS FILES ==== -->
+    <script src='assets/js/mixitup.min.js'></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
